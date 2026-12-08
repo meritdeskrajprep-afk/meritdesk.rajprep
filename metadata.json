@@ -1,0 +1,6 @@
+{
+  "name": "MeritDesk",
+  "description": "Crisp Notes. Daily Quizzes. Real Rank. Minimalist exam preparation workspace with OMR daily quizzes, video notes library, study vault, and Supabase-powered Admin Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
